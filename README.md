@@ -16,6 +16,11 @@ Email Me 👉 ✉️ **sujandey2310@gmail.com** For Collaboration/Projects or An
 
 Stay connected with me for my latest learning journey, technical projects, and innovations in Electronics, Robotics, IoT and VLSI.
 
+<!--Snake Game Repo View -->
+
+<div align="center">
+  <img src="https://profile-redme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/_ideal_boy_sujan_/?__pwa=1#) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/sujan-dey-55765b448) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@http://www.youtube.com/@Sujandey23) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sujandey2310@gmail.com) 
