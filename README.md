@@ -17,11 +17,11 @@ Email Me 👉 ✉️ **sujandey2310@gmail.com** For Collaboration/Projects or An
 Stay connected with me for my latest learning journey, technical projects, and innovations in Electronics, Robotics, IoT and VLSI.
 
 <!--Snake Game Repo View -->
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sujandey-ece-23/sujandey-ece-23/output/github-contribution-grid-snake-dark.svg>
- <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sujandey-ece-23/sujandey-ece-23/output/github-contribution-grid-snake.svg">
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/sujandey-ece-23/sujandey-ece-23/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sujandey-ece-23/sujandey-ece-23/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sujandey-ece-23/sujandey-ece-23/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/sujandey-ece-23/sujandey-ece-23/output/github-contribution-grid-snake-dark.svg">
+</picture>
     
 
 ## 🌐 Socials:
